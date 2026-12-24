@@ -738,7 +738,7 @@ get.GRCh <- function(genome = "hg19", genes = NULL, as.granges = FALSE) {
 #' is the name of the element. This data is used in function get.TFs in \pkg{ELMER} 
 #' to identify the real regulator TF whose motif is enriched in a given set of probes 
 #' and expression associate with average DNA methylation of these motif sites.
-#' @importFrom rvest html_table  %>%
+#' @importFrom rvest html_table
 #' @importFrom xml2 read_html 
 #' @export
 #' @param classification Select if we will use Family classification or sub-family

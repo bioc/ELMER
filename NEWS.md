@@ -1,3 +1,9 @@
+ELMER 2.39.1
+==============
+
+Changes:
+* Fixed installation with rvest 1.1.0. rvest no longer re-exports the `%>%` pipe, so ELMER no longer imports it from rvest.
+
 ELMER 2.37.3
 ==============
 
